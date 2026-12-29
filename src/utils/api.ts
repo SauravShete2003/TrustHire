@@ -23,7 +23,7 @@ async function postJson<T>(url: string, body: unknown): Promise<T> {
     );
   }
 
-  let raw: string;
+let raw: string;
   try {
     raw = await response.text();
   } catch {
