@@ -20,3 +20,10 @@ built UI but cannot run `/api/*` routes.
 Good fits: Render, Railway, Fly.io, Google Cloud Run, or a small VPS with a process manager.
 If you must use Vercel/Netlify, the API needs a serverless adapter; the current Express app
 expects a persistent Node process.
+
+## Docker
+
+```bash
+docker build -t trusthire .
+docker run -p 3000:3000 -e GEMINI_API_KEY=your_key trusthire
+```
