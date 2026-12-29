@@ -1,0 +1,6 @@
+{
+  "name": "TrustHire",
+  "description": "Check before you apply. Spot fake job offers, detect ghost jobs, and track your job applications across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
